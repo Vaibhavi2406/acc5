@@ -1,0 +1,17 @@
+#card
+{
+    display: flex; 
+    padding: 2%;
+
+}
+.card-img{
+    height: 200px;
+    width: 500px;
+}
+.img-div{
+    margin-left: 1;
+}
+.vdo-sec{
+    display: flex;
+    padding: 2%;
+}
